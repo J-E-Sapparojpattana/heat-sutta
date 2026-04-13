@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adittapariyaya Sutta | Clean Slate</title>
+    <style>
+        :root {
+            --bg-color: #0d0d0d;
+            --text-color: #d1d1d1;
+            --accent-color: #ffffff;
+            --dim-color: #666666;
+            --border-color: #222222;
+        }
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: 'Inter', 'Segoe UI', sans-serif;
+            margin: 0;
+            padding: 4rem 2rem;
+            display: flex;
+            justify-content: center;
+            letter-spacing: 0.02em;
+        }
+        .container {
+            max-width: 900px;
+            width: 100%;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 5rem;
+        }
+        h1 { 
+            font-weight: 200; 
+            font-size: 2.2rem; 
+            margin-bottom: 0.5rem;
+            color: var(--accent-color);
+        }
+        .subtitle { 
+            color: var(--dim-color); 
+            font-size: 0.9rem; 
+            text-transform: uppercase;
+            letter-spacing: 4px;
+        }
+        
+        .content-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            border-top: 1px solid var(--border-color);
+            padding-top: 3rem;
+        }
+        .lang-section {
+            line-height: 2;
+        }
+        .thai { font-size: 1.05rem; }
+        .english { font-size: 0.95rem; color: #b0b0b0; }
+        
+        .highlight {
+            color: var(--accent-color);
+            font-weight: 500;
+        }
+        .question {
+            margin-top: 2rem;
+            font-style: italic;
+            color: var(--dim-color);
+        }
+        .conclusion {
+            margin-top: 1rem;
+            border-left: 1px solid var(--dim-color);
+            padding-left: 1.5rem;
+        }
+
+        footer {
+            margin-top: 6rem;
+            text-align: center;
+            font-size: 0.75rem;
+            color: var(--dim-color);
+            letter-spacing: 1px;
+        }
+
+        @media (max-width: 768px) {
+            .content-grid { grid-template-columns: 1fr; gap: 2rem; }
+            body { padding: 2rem 1rem; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>อาทิตตปริยายสูตร</h1>
+        <p class="subtitle">Adittapariyaya Sutta</p>
+    </header>
+
+    <div class="content-grid">
+        <div class="lang-section thai">
+            <p>
+                จักษุ, โสตะ, ฆานะ, ชิวหา, กาย... จนถึง <span class="highlight">มโน (ใจ)</span> ก็เป็นของร้อน
+            </p>
+            <p>
+                รูป, เสียง, กลิ่น, รส, โผฏฐัพพะ... จนถึง <span class="highlight">ธัมมารมณ์</span> ก็เป็นของร้อน
+            </p>
+            <p>
+                วิญญาณทางใจ, มโนสัมผัส, และเวทนาทางใจที่เกิดขึ้นเพราะมโนสัมผัสเป็นปัจจัย แม้อันใดเป็นสุขก็ดี เป็นทุกข์ก็ดี ไม่ใช่ทุกข์ไม่ใช่สุขก็ดี แม้อันนั้นก็เป็นของร้อน
+            </p>
+            
+            <div class="question">ร้อนเพราะอะไร?</div>
+            <div class="conclusion">
+                ร้อนเพราะไฟคือ <span class="highlight">ราคะ</span> (ความกำหนัดยินดี), <span class="highlight">โทสะ</span> (ความขัดเคืองโกรธแค้น), <span class="highlight">โมหะ</span> (ความหลงไม่รู้จริง)<br>
+                ร้อนเพราะความเกิด แก่ เจ็บ ตาย ความทุกข์กาย ความทุกข์ใจ<br>
+                เราจึงกล่าวว่าเป็นของร้อน
+            </div>
+        </div>
+
+        <div class="lang-section english">
+            <p>
+                The Eye, Ear, Nose, Tongue, Body... and the <span class="highlight">Mind</span> are burning.
+            </p>
+            <p>
+                Forms, sounds, smells, tastes, touches... and <span class="highlight">Mental phenomena</span> are burning.
+            </p>
+            <p>
+                Mind-consciousness, mind-contact, and any feeling that arises with mind-contact as condition—whether pleasant, painful, or neither-pleasant-nor-painful—that too is burning.
+            </p>
+            
+            <div class="question">Burning with what?</div>
+            <div class="conclusion">
+                Burning with the fires of <span class="highlight">Raga</span> (Lust), <span class="highlight">Dosa</span> (Hatred), and <span class="highlight">Moha</span> (Delusion).<br>
+                Burning with birth, aging, death, sorrow, and despair.<br>
+                This, I say, is burning.
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 CLEAN SLATE PROJECT | ARTISAN MINIMALISM
+    </footer>
+</div>
+
+</body>
+</html>
